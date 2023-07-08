@@ -29,7 +29,7 @@ Agile
  2. XP
  3. Scrum 
  4. 
-**Manifesto for Agile Software Development**
+**Manifesto for Agile Software Development** <br/>
 That is, while there is value in the items on the right , we value the items on the left more. 
 
 
