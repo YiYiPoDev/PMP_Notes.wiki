@@ -43,8 +43,13 @@ That is, while there is value in the items on the right , we value the items on 
 Iterative => single delivery <br/>
 Incremental => frequently delivery
 
-Predictive
+**Predictive**
 1. single delivery  
+
+Adaptive => 3 4 3 
+Role : 3 
+Event : 4 
+Artifact : 3
 
 
  
