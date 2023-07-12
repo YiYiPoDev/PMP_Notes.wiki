@@ -39,8 +39,8 @@ That is, while there is value in the items on the right , we value the items on 
 **Stacey Matrix Diagram** <br/>
 <img url="https://www.researchgate.net/profile/Oemer-Uludag/publication/336899045/figure/fig3/AS:819699818430465@1572443074099/Stacey-Matrix-Stacey-1996-adapted-to-software-development.png"/> 
 
-**Incremental and Iterative Delivery** (Agile/Adaptive)
-Iterative => single delivery 
+**Incremental and Iterative Delivery** (Agile/Adaptive)<br/>
+Iterative => single delivery <br/>
 Incremental => frequently delivery
 
 
