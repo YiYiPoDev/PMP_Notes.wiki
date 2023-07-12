@@ -37,9 +37,7 @@ That is, while there is value in the items on the right , we value the items on 
 4. Responding to change over following plan 
 
 **Stacey Matrix Diagram** <br/>
-https://www.researchgate.net/profile/Oemer-Uludag/publication/336899045/figure/fig3/AS:819699818430465@1572443074099/Stacey-Matrix-Stacey-1996-adapted-to-software-development.png
-
-
+<img url="https://www.researchgate.net/profile/Oemer-Uludag/publication/336899045/figure/fig3/AS:819699818430465@1572443074099/Stacey-Matrix-Stacey-1996-adapted-to-software-development.png"/> 
 
 
 
