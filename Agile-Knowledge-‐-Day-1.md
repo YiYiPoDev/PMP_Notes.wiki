@@ -31,6 +31,14 @@ Agile
  4. 
 **Manifesto for Agile Software Development** <br/>
 That is, while there is value in the items on the right , we value the items on the left more. 
+1. Individuals and interactions over process and tools 
+2. Working software over comprehensive documentations 
+3. Customer collaboration over contract negotiation
+4. Responding to change over following plan 
+
+**Stacey Matrix**
+![Stacey Matrix Diagram](https://www.researchgate.net/profile/Oemer-Uludag/publication/336899045/figure/fig3/AS:819699818430465@1572443074099/Stacey-Matrix-Stacey-1996-adapted-to-software-development.png)
+
 
 
 
