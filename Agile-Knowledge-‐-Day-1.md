@@ -43,5 +43,8 @@ That is, while there is value in the items on the right , we value the items on 
 Iterative => single delivery <br/>
 Incremental => frequently delivery
 
+Predictive
+1. single delivery  
+
 
  
