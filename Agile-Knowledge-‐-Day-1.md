@@ -47,7 +47,7 @@ Incremental => frequently delivery
 1. single delivery  
 
 Adaptive => 3 4 3 <br/> 
-Role : 3 (Product Owner, Scrum Master, Developers) 
+Role : 3 (Product Owner, Scrum Master, Developers) <br/>
 Event : 4 
 Artifact : 3
 
