@@ -51,5 +51,8 @@ Role : 3
 Event : 4 
 Artifact : 3
 
+**Scrum Team**
+1. Cross functional 
+2. Self managing 
+3. 10 or fewer
 
- 
