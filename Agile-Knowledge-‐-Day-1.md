@@ -48,7 +48,7 @@ Incremental => frequently delivery
 
 Adaptive => 3 4 3 <br/> 
 Role : 3 (Product Owner, Scrum Master, Developers) <br/>
-Event : 4 
+Event : 4 <br/>
 Artifact : 3
 
 **Scrum Team**
