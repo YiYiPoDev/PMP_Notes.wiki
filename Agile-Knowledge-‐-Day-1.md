@@ -46,8 +46,8 @@ Incremental => frequently delivery
 **Predictive**
 1. single delivery  
 
-Adaptive => 3 4 3 
-Role : 3 
+Adaptive => 3 4 3 <br/> 
+Role : 3 (Product Owner, Scrum Master, Developers) 
 Event : 4 
 Artifact : 3
 
